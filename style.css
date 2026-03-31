@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    /* Background gradient pink ke biru sesuai foto */
+    background: linear-gradient(145deg, #d83b9b 0%, #1750ba 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 55px 45px;
+    border-radius: 4px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.login-box h1 {
+    color: #333;
+    font-weight: 800;
+    font-size: 24px;
+    margin-bottom: 45px;
+    letter-spacing: 0.5px;
+}
+
+.input-container {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-container i {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0a0a0;
+    font-size: 16px;
+}
+
+.input-container input {
+    width: 100%;
+    background-color: #ededed;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 16px 15px 16px 50px;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-container input::placeholder {
+    color: #a0a0a0;
+}
+
+.input-container input:focus {
+    border-color: #d83b9b;
+    background-color: #fff;
+}
+
+.remember-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+    padding-left: 2px;
+}
+
+.remember-row input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #d83b9b;
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    margin-right: 10px;
+}
+
+.remember-row input[type="checkbox"]:checked {
+    background-color: white;
+}
+
+.remember-row input[type="checkbox"]:checked::after {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    color: #d83b9b;
+    font-size: 11px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.remember-row label {
+    font-size: 13px;
+    color: #999;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #de4492; /* Warna pink pada tombol yg sesuai dgn foto */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+    letter-spacing: 0.5px;
+}
+
+.submit-btn:hover {
+    background-color: #c4327c;
+}
+
+.divider {
+    margin: 35px 0;
+    position: relative;
+}
+
+.divider::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 1px;
+    background-color: #eee;
+    z-index: 1;
+}
+
+.divider span {
+    position: relative;
+    background-color: #ffffff;
+    padding: 0 15px;
+    color: #999;
+    font-size: 13px;
+    font-weight: 500;
+    z-index: 2;
+}
+
+.social-login {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.social-btn:hover {
+    background-color: #f7f7f7;
+}
+
+.social-btn .fb-icon {
+    color: #3b5998;
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.g-icon-svg {
+    margin-right: 8px;
+}
+
+.signup-row {
+    font-size: 13px;
+    color: #999;
+    font-weight: 500;
+}
+
+.signup-row a {
+    color: #999;
+    text-decoration: none;
+    border-bottom: 1px solid #999;
+    padding-bottom: 1px;
+    transition: all 0.2s;
+}
+
+.signup-row a:hover {
+    color: #666;
+    border-color: #666;
+}
+
+/* Styling untuk footer peringatan keamanan */
+.security-banner {
+    background-color: #ffe8e8;
+    color: #d32f2f;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border-top: 3px solid #d32f2f;
+    border-bottom: 3px solid #d32f2f;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.security-banner i {
+    margin-right: 5px;
+}
